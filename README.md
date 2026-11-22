@@ -1,82 +1,162 @@
-# Safety Review BI Prototype
+# Manufacturing Safety Analytics Dashboard
 
-## Overview
-This project demonstrates a straightforward **Excel-to-Power BI workflow** designed to visualize safety performance metrics within a manufacturing environment.  
-It highlights how simple data connections and dashboard design can support safety leaders in monitoring incidents, audits, and compliance trends.
+**Power BI portfolio project | Excel data modeling | Operational safety KPI reporting**
 
-The goal is to showcase proficiency in:
-- Building **Power BI dashboards** from Excel data sources  
-- Designing **clear, actionable visuals** for operational decision-making  
-- Applying **data storytelling** to communicate safety insights effectively  
+A decision-support dashboard that transforms manufacturing safety data into executive views of incident trends, lost-time events, payroll activity, and audit performance. This project demonstrates an end-to-end BI workflow: source data preparation, relationship modeling, DAX-based KPI development, and dashboard design in Microsoft Power BI.
 
----
+![Executive safety dashboard](<Dashboard%20Images/Executive%20Overview%20.png>)
 
-## Project Architecture
+## Why This Project Matters
 
-### Data Flow
-1. **Excel Source Files** → AI-generated sample safety data  
-2. **Power BI Desktop** → Data modeling, visualization, and dashboard creation  
+Safety teams need a concise way to identify where incidents occur, understand severity patterns, and monitor performance over time. This prototype turns raw Excel records into an accessible dashboard for operational and executive review.
 
-### Dashboard Structure
-- **Business Safety Review Dashboard** – Executive overview of safety KPIs  
-- **Incident Matrix & Severity Breakdown** – Visual representation of incident trends  
-- **Audit & Compliance Tracking** – Monitoring inspection progress and completion rates  
-- **Quarterly Metrics** – Year-over-year comparisons for safety performance  
+The project showcases:
 
----
+- **Business intelligence development** — building a connected analytical model in Power BI
+- **DAX measures** — calculating incident, severity, and compliance indicators
+- **Data modeling** — connecting operational safety, lost-time, and payroll datasets
+- **Executive reporting** — presenting KPIs and trends in a clear decision-oriented layout
+- **Data storytelling** — translating operational records into actionable visual insights
 
-## Key Features
-- **Excel Integration:** Imported structured safety data directly into Power BI.  
-- **Data Modeling:** Created relationships between incident, audit, and compliance tables.  
-- **DAX Measures:** Calculated KPIs such as incident frequency, audit completion rate, and severity index.  
-- **Dashboard Design:** Developed an executive-style layout for safety leaders to review performance at a glance.  
+## Dashboard Preview
 
----
+### Executive Overview
 
-## Dashboard Pages
-1. **Executive Overview** – Summary of key safety KPIs  
-2. **Incident Trends** – Rolling 12-month incident rate visualization  
-3. **Audit & Compliance** – Tracking open and completed audits  
-4. **Severity Breakdown** – Pie charts and matrices for incident severity  
-5. **Quarterly Metrics** – Comparative analysis across years  
+![Executive Overview](<Dashboard%20Images/Executive%20Overview%20.png>)
 
----
+Provides a high-level view of safety performance for leadership review.
 
-## Tech Stack
-| Tool | Purpose |
-|------|----------|
-| **Excel** | Source data for safety operations |
-| **Power BI** | Data modeling, DAX, and visualization |
+### Data Model
 
----
+![Power BI data model](<Dashboard%20Images/Data%20Modeling%20View.png>)
 
-## Setup Instructions
-1. Place the Excel safety dataset into the `/Raw Files` directory.  
-2. Open the Power BI file in `/Dashboard Images` or `/PowerBI Model`.  
-3. Refresh data connections to load the latest Excel data.  
-4. Explore visuals and KPIs across dashboard pages.
+Shows the relationships used to connect the source data and support cross-filtered reporting.
 
----
+## Analytical Scope
+
+The prototype brings together multiple operational data areas:
+
+- Safety review records and business-level incident information
+- Lost-time reporting
+- Payroll system activity
+- Incident severity and trend analysis
+- Audit, compliance, and quarterly performance views
+
+> The repository contains a prototype with sample or anonymized operational data. It is intended to demonstrate analysis and dashboard-design skills, not to represent a validated production reporting system.
+
+## Data and Model
+
+```text
+Raw Excel workbooks
+        │
+        ├── Business Safety Review.xlsx
+        ├── Lost-Time Sheet.xlsx
+        └── Payroll System Log.xlsx
+        │
+        ▼
+Power Query / Excel-based source connection
+        │
+        ▼
+Power BI data model
+        │
+        ├── Relationships
+        ├── DAX measures
+        └── Calculated KPIs
+        │
+        ▼
+Executive and operational dashboard views
+```
+
+## Key Dashboard Components
+
+| Component | Business purpose |
+|---|---|
+| Executive overview | Summarize safety KPIs for leadership review |
+| Incident trends | Examine changes in incident activity over time |
+| Severity breakdown | Identify the distribution and concentration of severity |
+| Audit and compliance tracking | Monitor reporting and completion status |
+| Quarterly metrics | Compare performance across reporting periods |
+
+## Tools and Techniques
+
+- **Microsoft Power BI Desktop** — dashboard development and data visualization
+- **Microsoft Excel** — source data storage and data preparation
+- **Power Query** — source extraction and transformation
+- **DAX** — KPI measures and analytical calculations
+- **Relational data modeling** — table relationships and filter behavior
+- **Dashboard design** — executive-oriented layout and data storytelling
 
 ## Repository Structure
-safety-review-bi-prototype/
-│
-├── Raw Files/               # Excel source data for safety operations
-├── Dashboard Images/        # Screenshots of Power BI dashboard pages
-└── README.md    
 
+```text
+.
+├── Dashboard Images/
+│   ├── Business Safety Review.pbix
+│   ├── Data Modeling View.png
+│   └── Executive Overview .png
+├── Raw Files/
+│   ├── Business Safety Review.xlsx
+│   ├── Lost-Time Sheet.xlsx
+│   └── Payroll System Log.xlsx
+└── README.md
+```
 
----
+## Opening the Project
 
-## Outcomes
-- Built a **simple yet effective BI dashboard** for safety management.  
-- Demonstrated **Power BI proficiency** using Excel as a data source.  
-- Delivered **executive-level insights** into incident trends and audit performance.  
-- Showcased **data storytelling** for operational safety leadership.
+### Prerequisites
 
----
+- Microsoft Power BI Desktop
+- Microsoft Excel
+- Windows operating system
 
-## 🔗 Author
+### Run the dashboard
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/samjmaxwell/safety-review-bi-prototype.git
+   cd safety-review-bi-prototype
+   ```
+
+2. Open `Dashboard Images/Business Safety Review.pbix` in Power BI Desktop.
+
+3. If prompted to update or verify source paths, confirm that the Excel files in `Raw Files/` are selected as the data sources.
+
+4. Select **Refresh** in Power BI Desktop to load the workbook data.
+
+5. Explore the dashboard pages and use report slicers to filter the views.
+
+> File names in the `.pbix` may contain existing absolute or relative source paths. If refresh fails, update the Excel connection paths in Power Query to match the location of this repository on your machine.
+
+## Resume Highlights
+
+- Designed a Power BI safety dashboard using multiple Excel-based operational datasets.
+- Built a relational model and DAX measures to support executive-level KPI reporting.
+- Developed incident, lost-time, severity, and compliance views for operational decision-making.
+- Presented source relationships and analytical outputs through clear, business-oriented visualizations.
+
+## Recommended Portfolio Improvements
+
+- Replace synthetic or anonymized records with clearly documented sample data.
+- Publish a public Power BI sample or short dashboard walkthrough video.
+- Add a data dictionary and document source fields, refresh behavior, and DAX measures.
+- Include validation checks for data quality and refresh failures.
+- Improve file naming and folder structure to remove accidental placeholder files.
+- Add a methodology section with KPI definitions and calculation formulas.
+
+## Known Limitations
+
+- This repository is a BI prototype rather than a production safety system.
+- The workbook source and refresh configuration should be reviewed before redistribution or reuse.
+- The README does not currently define every source field or KPI formula.
+- No automated tests or data-validation pipeline are included.
+
+## License
+
+No license has been added to this repository. If the project is intended for public reuse or collaboration, add an appropriate open-source license and confirm that all included data is suitable for sharing.
+
+## Author
+
 **Samuel John-Maxwell**  
-Charlottetown, PE, Canada  
-*Data Analytics & Process Improvement Professional*
+Charlottetown, Prince Edward Island, Canada  
+Data Analytics & Process Improvement
