@@ -91,15 +91,19 @@ Executive and operational dashboard views
 ```text
 .
 ├── Dashboard Images/
+│   ├── .pbi
 │   ├── Business Safety Review.pbix
 │   ├── Data Modeling View.png
 │   └── Executive Overview .png
 ├── Raw Files/
+│   ├── .xlsx
 │   ├── Business Safety Review.xlsx
 │   ├── Lost-Time Sheet.xlsx
 │   └── Payroll System Log.xlsx
 └── README.md
 ```
+
+The purpose of the `.pbi` and `.xlsx` entries is not documented. They are retained as-is; confirm whether they are intentional before renaming or removing them.
 
 ## Opening the Project
 
@@ -114,8 +118,8 @@ Executive and operational dashboard views
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/samjmaxwell/safety-review-bi-prototype.git
-   cd safety-review-bi-prototype
+   git clone https://github.com/samjmaxwell/manufacturing-workplace-safety-performance-analysis.git
+   cd manufacturing-workplace-safety-performance-analysis
    ```
 
 2. Open `Dashboard Images/Business Safety Review.pbix` in Power BI Desktop.
@@ -127,6 +131,8 @@ Executive and operational dashboard views
 5. Explore the dashboard pages and use report slicers to filter the views.
 
 > File names in the `.pbix` may contain existing absolute or relative source paths. If refresh fails, update the Excel connection paths in Power Query to match the location of this repository on your machine.
+
+> Before redistributing this project, verify that every workbook and report contains only synthetic or appropriately anonymized data and that you have permission to publish it. Do not add confidential source records.
 
 ## Resume Highlights
 
